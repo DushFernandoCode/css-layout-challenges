@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExploreWorld Travel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        header .logo {
+            font-size: 1.3rem;
+            /* margin-left: 20px; */
+        }
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            background-color: #1F6F5F;
+            color: white;
+            align-items: center;
+            padding: 20px 20px;
+        }
+        a {
+            text-decoration: none;
+        }
+        a:visited {
+            color: inherit;
+        }
+        .nav ul {
+            display: flex;
+            gap: 20px;
+            font-size: 1.1em;
+        }
+        .nav li {
+            list-style: none;
+            text-decoration: none;
+        }
+        
+        .nav ul:last-child h1 {
+            /* margin-right: 20px; */
+        }
+        .banner {
+            background-color: #2FA084;
+            text-align: center;
+            padding: 70px;
+            color: white;
+        }
+        .banner h1 {
+            font-size: 2.5rem;
+        }
+        .banner > p {
+            padding: 20px 40px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .button {
+            background-color: #6FCF97;
+            padding: 10px;
+            width: 100px;
+            margin: 10px auto;
+            border-radius: 5px;
+            color: black;
+            font-weight: 600;
+        }
+        .button:hover {
+            cursor: pointer;
+            box-shadow: 0 0 5px 5px rgba(255, 255, 255, 0.4);
+            color: white;
+        }
+        body {
+            background-color: #EEEEEE;
+        }
+        main h2 {
+            text-align: center;
+            text-transform: capitalize;
+            padding-top: 50px;
+            font-size: 2rem;
+        }
+        .container {
+            margin: 50px auto;
+            display: flex;
+            justify-content: center;
+        }
+        .card {
+            flex: 1;
+            max-width: 300px;
+            margin: 0 20px;
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        h3 {
+            text-transform: capitalize;
+            padding-bottom: 20px;
+        }
+        .sub {
+            display: flex;
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 1100px;
+        }
+        .sub div {
+            flex: 1;
+            margin: 0 auto;
+        }
+        .sub div:first-child {
+            padding: 70px 50px;
+            background-color: white;
+        }
+        .sub > div h2 {
+            text-transform: capitalize;
+            padding: 10px;
+        }
+        .sub div:last-child {
+            background-color: grey;
+            /* margin-right: 20px; */
+        }
+        footer {
+            text-align: center;
+            background-color: #1F6F5F;
+            padding: 25px;
+            margin: 10px auto;
+            color: white;
+        }
+        span {
+            font-weight: bold;
+        }
+        @media (max-width: 770px) {
+            .container {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+            .card {
+                flex: 1;
+                max-width: 700px;
+            }
+            .sub {
+                display: flex;
+                flex-direction: column;;
+            }
+            .sub div {
+                max-width: 700px;
+                width: 100%;
+                /* padding: 20px; */
+                margin: auto 0;
+            }
+            .sub div:first-child {
+                padding: 70px 0;
+            }   
+            .sub > div h2 {
+            padding: 0 50px;
+            }         
+            .sub > div p {
+            padding: 10px 50px;
+            }      
+            .sub div:last-child {
+                background-color: grey;
+                padding: 0;
+                min-height: 250px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <h1 class="logo">ExploreWorld</h1>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Tours</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </div>
+        <div class="banner">
+            <h1>Discover your next adventure</h1>
+            <p>Explore Beautiful destinations, create unforgettable memories, and see the world from a completely new perspective with us</p>
+            <div class="button"><p>Get Started</p></div>
+        </div>
+    </header>
+    <main>
+        <h2>Our services</h2>
+        <div class="container">
+            <div class="card">
+                <h3>flight booking</h3>
+                <p>We find the best deals and shortest routes for your travel needs seamlessly.</p>
+            </div>
+            <div class="card">
+                <h3>hotel deals</h3>
+                <p>Stay in highly-rated, comfortable accommodations tailored perfectly to your budget.</p>
+            </div>
+            <div class="card">
+                <h3>guided tours</h3>
+                <p>Learn the deep secrets of every city with our expert, local professional guides.</p>
+            </div>
+        </div>
+    </main>
+    <div class="sub">
+        <div>
+            <h2>why choose us?</h2>
+            <p>We take care of all the stressful planning so you can focus 100% on enjoying your trip. With 24/7 global support and
+            custom travel itineraries, you'll never feel lost or overwhelmed while abroad.</p>
+        </div>
+        <div></div>
+    </div>
+    <footer>
+        <p>&copy; ExploreWorld Travel. All Right Reserved.</p>
+    </footer>    
+</body>
+</html>
